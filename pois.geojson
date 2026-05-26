@@ -1,0 +1,2044 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7758112,
+          -9.5545209
+        ]
+      },
+      "properties": {
+        "osm_id": "node/795849782",
+        "name": "",
+        "type": "bus_stop",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7736417,
+          -9.5533985
+        ]
+      },
+      "properties": {
+        "osm_id": "node/795932134",
+        "name": "",
+        "type": "bus_stop",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7778526,
+          -9.5550982
+        ]
+      },
+      "properties": {
+        "osm_id": "node/795941790",
+        "name": "",
+        "type": "post_box",
+        "amenity": "post_box"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7727523,
+          -9.5532256
+        ]
+      },
+      "properties": {
+        "osm_id": "node/795971036",
+        "name": "",
+        "type": "taxi",
+        "amenity": "taxi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7730051,
+          -9.5538644
+        ]
+      },
+      "properties": {
+        "osm_id": "node/795973250",
+        "name": "",
+        "type": "parking",
+        "amenity": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7753939,
+          -9.5541734
+        ]
+      },
+      "properties": {
+        "osm_id": "node/795975057",
+        "name": "Passaporte Juliana",
+        "type": "fast_food",
+        "amenity": "fast_food",
+        "drive_through": "no"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7722132,
+          -9.5536593
+        ]
+      },
+      "properties": {
+        "osm_id": "node/795976598",
+        "name": "ICHCA Lanches",
+        "type": "fast_food",
+        "amenity": "fast_food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7762373,
+          -9.554988
+        ]
+      },
+      "properties": {
+        "osm_id": "node/795976852",
+        "name": "",
+        "type": "recycling",
+        "amenity": "recycling",
+        "recycling_type": "container"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7738393,
+          -9.5539326
+        ]
+      },
+      "properties": {
+        "osm_id": "node/795977444",
+        "name": "",
+        "type": "parking",
+        "amenity": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7773874,
+          -9.5553363
+        ]
+      },
+      "properties": {
+        "osm_id": "node/795994881",
+        "name": "",
+        "type": "bus_stop",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7781208,
+          -9.5552291
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2124586086",
+        "name": "Banco do Brasil",
+        "type": "bank",
+        "amenity": "bank",
+        "atm": "yes",
+        "brand": "Banco do Brasil",
+        "brand:wikidata": "Q610817",
+        "brand:wikipedia": "en:Banco do Brasil"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7788851,
+          -9.5561111
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2621508827",
+        "name": "",
+        "type": "stop_position",
+        "public_transport": "stop_position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7767129,
+          -9.553345
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2693638301",
+        "name": "",
+        "type": "parking",
+        "amenity": "parking",
+        "capacity": "9",
+        "fee": "no",
+        "parking": "surface"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7775796,
+          -9.5549521
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2693638328",
+        "name": "Santander",
+        "type": "bank",
+        "amenity": "bank",
+        "atm": "yes",
+        "brand": "Santander",
+        "brand:wikidata": "Q5835668"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7767284,
+          -9.5549954
+        ]
+      },
+      "properties": {
+        "osm_id": "node/2874699205",
+        "name": "",
+        "type": "stop_position",
+        "public_transport": "stop_position",
+        "traffic_calming": "bump"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7755497,
+          -9.5554129
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3719156212",
+        "name": "Restaurante do CEDU",
+        "type": "restaurant",
+        "amenity": "restaurant",
+        "internet_access": "no",
+        "smoking": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7760253,
+          -9.5549897
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3719156214",
+        "name": "Xerox do DCE",
+        "type": "copyshop",
+        "check_date:opening_hours": "2022-10-08",
+        "opening_hours:signed": "no",
+        "shop": "copyshop"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7746,
+          -9.5540909
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3719156222",
+        "name": "",
+        "type": "bus_stop",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7767529,
+          -9.5549262
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3719169642",
+        "name": "",
+        "type": "bus_stop",
+        "bench": "yes",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7776712,
+          -9.5557861
+        ]
+      },
+      "properties": {
+        "osm_id": "node/3827674473",
+        "name": "",
+        "type": "fast_food",
+        "amenity": "fast_food"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7788989,
+          -9.5560888
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4068708399",
+        "name": "",
+        "type": "bus_stop",
+        "bench": "no",
+        "bin": "no",
+        "bus": "yes",
+        "highway": "bus_stop",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7752761,
+          -9.5538498
+        ]
+      },
+      "properties": {
+        "osm_id": "node/4073679115",
+        "name": "Ufa! Lanches",
+        "type": "fast_food",
+        "amenity": "fast_food",
+        "changing_table": "no",
+        "changing_table:fee": "no",
+        "internet_access": "no",
+        "name:signed": "no",
+        "smoking": "no",
+        "takeaway": "yes",
+        "toilets": "no",
+        "toilets:wheelchair": "no",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7786659,
+          -9.55583
+        ]
+      },
+      "properties": {
+        "osm_id": "node/9976464543",
+        "name": "Instituto de Educação Física e Esporte (IEFE-UFAL)",
+        "type": "university",
+        "addr:city": "Maceió",
+        "addr:postcode": "57072-900",
+        "addr:street": "Av. Lourival Melo Mota, S/N",
+        "addr:suburb": "Cidade Universitária",
+        "amenity": "university",
+        "internet_access": "yes",
+        "website": "https://iefe.ufal.br/"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.773916,
+          -9.553078
+        ]
+      },
+      "properties": {
+        "osm_id": "way/37060474",
+        "name": "Universidade Federal de Alagoas",
+        "type": "university",
+        "addr:city": "Maceió",
+        "addr:postcode": "57072-900",
+        "addr:state": "AL",
+        "addr:street": "Avenida Lourival Melo Mota",
+        "alt_name": "Universidade Federal de Alagoas Campus Aristóteles Calazans Simões",
+        "amenity": "university",
+        "loc_name": "Universidade Federal de Alagoas Campus A. C. Simões",
+        "phone": "+55 82 3214-1000",
+        "short_name": "UFAL",
+        "start_date": "1961-01-25",
+        "website": "https://ufal.br/ufal/institucional/os-campi/campus-a-c-simoes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7770064,
+          -9.5547278
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64962904",
+        "name": "Instituto de Geografia, Desenvolvimento e Meio Ambiente",
+        "type": "school",
+        "amenity": "school",
+        "building": "yes",
+        "short_name": "IGDEMA"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7740702,
+          -9.5541149
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64963102",
+        "name": "Faculdade de Serviço Social",
+        "type": "university",
+        "addr:city": "Maceió",
+        "building": "university",
+        "short_name": "FSSO"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7764631,
+          -9.5544608
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64963258",
+        "name": "Instituto de Meteorologia",
+        "type": "university",
+        "amenity": "university",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7801603,
+          -9.5558442
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64963326",
+        "name": "Ginásio da UFAL",
+        "type": "hangar",
+        "addr:city": "Maceió",
+        "building": "hangar",
+        "leisure": "sports_centre"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7814122,
+          -9.5562806
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64963327",
+        "name": "CAIC - UFAL",
+        "type": "school",
+        "addr:city": "Maceió",
+        "amenity": "school",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7725195,
+          -9.5537384
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64963499",
+        "name": "ICHCA",
+        "type": "university",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.77334,
+          -9.5542074
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64963500",
+        "name": "Bloco 18 - João de Deus",
+        "type": "university",
+        "building": "university",
+        "operator": "PROGRAD - Pro-Reitoria de Graduação"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7753993,
+          -9.5535849
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64963507",
+        "name": "Bloco 13",
+        "type": "university",
+        "building": "university",
+        "ref": "13"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7758587,
+          -9.5550125
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64963566",
+        "name": "Antigo Restaurante Universitário",
+        "type": "building",
+        "addr:housename": "Restaurante Universitário",
+        "addr:street": "Pista da UFAL",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7754771,
+          -9.5551698
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64974358",
+        "name": "Centro de Educação",
+        "type": "university",
+        "building": "university",
+        "short_name": "CEDU"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7759118,
+          -9.5538621
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64975419",
+        "name": "Instituto de Física",
+        "type": "university",
+        "building": "university",
+        "nohousenumber": "yes",
+        "ref": "11",
+        "short_name": "IF"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7747082,
+          -9.5528844
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64976051",
+        "name": "Núcleo de Pesquisas Multidisciplinar",
+        "type": "university",
+        "alt_name": "Severinão",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7743045,
+          -9.554678
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64979399",
+        "name": "Polo Maceió EAD",
+        "type": "university",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7768609,
+          -9.5543335
+        ]
+      },
+      "properties": {
+        "osm_id": "way/64980223",
+        "name": "Bloco 07 - Salas de Aula",
+        "type": "school",
+        "amenity": "school",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7787548,
+          -9.555522
+        ]
+      },
+      "properties": {
+        "osm_id": "way/156943706",
+        "name": "IEFE",
+        "type": "university",
+        "addr:city": "Maceió",
+        "addr:postcode": "57072-900",
+        "addr:street": "Avenida Lourival Melo Mota",
+        "addr:suburb": "Cidade Universitária",
+        "amenity": "university",
+        "internet_access": "yes",
+        "nohousenumber": "yes",
+        "website": "https://iefe.ufal.br/institucional/quem-somos"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7745172,
+          -9.5534144
+        ]
+      },
+      "properties": {
+        "osm_id": "way/156943707",
+        "name": "Núcleo de Desenvolvimento Infantil",
+        "type": "school",
+        "building": "school",
+        "short_name": "NDI"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7796337,
+          -9.5557655
+        ]
+      },
+      "properties": {
+        "osm_id": "way/156950614",
+        "name": "Parque Aquático do IEFE-UFAL",
+        "type": "water_park",
+        "addr:city": "Maceió",
+        "addr:postcode": "57072-900",
+        "addr:street": "Avenida Lourival Melo Mota",
+        "addr:suburb": "Cidade Universitária",
+        "leisure": "water_park",
+        "nohousenumber": "yes",
+        "sport": "swimming;natação"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7749974,
+          -9.5534685
+        ]
+      },
+      "properties": {
+        "osm_id": "way/157086397",
+        "name": "Instituto de Química e Biotecnologia",
+        "type": "university",
+        "amenity": "university",
+        "short_name": "IQB"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7748873,
+          -9.5545495
+        ]
+      },
+      "properties": {
+        "osm_id": "way/157086398",
+        "name": "Instituto de Computação e Instituto de Matemática",
+        "type": "university",
+        "building": "university",
+        "building:levels": "2",
+        "short_name": "IC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7747224,
+          -9.5549846
+        ]
+      },
+      "properties": {
+        "osm_id": "way/168371685",
+        "name": "CPMAT",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7768097,
+          -9.5532409
+        ]
+      },
+      "properties": {
+        "osm_id": "way/202492816",
+        "name": "IC - Instituto de Computação",
+        "type": "school",
+        "building": "school",
+        "building:levels": "2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7765431,
+          -9.555576
+        ]
+      },
+      "properties": {
+        "osm_id": "way/202492922",
+        "name": "Biblioteca Central",
+        "type": "library",
+        "air_conditioning": "yes",
+        "amenity": "library",
+        "building": "yes",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:ssid": "UFAL",
+        "opening_hours": "Mo-Fr 07:20-22:00",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7743293,
+          -9.5535621
+        ]
+      },
+      "properties": {
+        "osm_id": "way/211214071",
+        "name": "",
+        "type": "parking",
+        "amenity": "parking",
+        "parking": "surface"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7751617,
+          -9.5545241
+        ]
+      },
+      "properties": {
+        "osm_id": "way/211285491",
+        "name": "",
+        "type": "parking",
+        "amenity": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7745397,
+          -9.5542493
+        ]
+      },
+      "properties": {
+        "osm_id": "way/211285741",
+        "name": "",
+        "type": "parking",
+        "access": "yes",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7744129,
+          -9.5544826
+        ]
+      },
+      "properties": {
+        "osm_id": "way/211285745",
+        "name": "Praça de Alimentação UFAL",
+        "type": "park",
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7759523,
+          -9.5544501
+        ]
+      },
+      "properties": {
+        "osm_id": "way/211286502",
+        "name": "",
+        "type": "parking",
+        "amenity": "parking",
+        "parking": "street_side"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7754499,
+          -9.554771
+        ]
+      },
+      "properties": {
+        "osm_id": "way/211286503",
+        "name": "Praça da Paz",
+        "type": "park",
+        "leisure": "park"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7743162,
+          -9.5526799
+        ]
+      },
+      "properties": {
+        "osm_id": "way/211292115",
+        "name": "LCCV",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7741424,
+          -9.5528675
+        ]
+      },
+      "properties": {
+        "osm_id": "way/211293305",
+        "name": "",
+        "type": "parking",
+        "amenity": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7791605,
+          -9.5491063
+        ]
+      },
+      "properties": {
+        "osm_id": "way/263554077",
+        "name": "Complexo Penitenciário de Maceió",
+        "type": "prison",
+        "addr:street": "Avenida Lourival M. Mota",
+        "amenity": "prison"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7779349,
+          -9.555161
+        ]
+      },
+      "properties": {
+        "osm_id": "way/263722474",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7786298,
+          -9.5563232
+        ]
+      },
+      "properties": {
+        "osm_id": "way/263722515",
+        "name": "",
+        "type": "parking",
+        "amenity": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7778599,
+          -9.5553508
+        ]
+      },
+      "properties": {
+        "osm_id": "way/263722516",
+        "name": "",
+        "type": "parking",
+        "amenity": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7811015,
+          -9.5545694
+        ]
+      },
+      "properties": {
+        "osm_id": "way/283629059",
+        "name": "Estádio Universitário do IEFE-UFAL",
+        "type": "stadium",
+        "addr:city": "Maceió",
+        "addr:postcode": "57072-900",
+        "addr:street": "Avenida Lourival Melo Mota",
+        "addr:suburb": "Cidade Universitária",
+        "leisure": "stadium",
+        "nohousenumber": "yes",
+        "sport": "futebol"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7697506,
+          -9.5527465
+        ]
+      },
+      "properties": {
+        "osm_id": "way/283629060",
+        "name": "",
+        "type": "parking",
+        "amenity": "parking",
+        "parking": "surface"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7779879,
+          -9.5530404
+        ]
+      },
+      "properties": {
+        "osm_id": "way/288827033",
+        "name": "",
+        "type": "pitch",
+        "leisure": "pitch",
+        "sport": "soccer"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7737955,
+          -9.5546073
+        ]
+      },
+      "properties": {
+        "osm_id": "way/326103196",
+        "name": "Faculdade de Economia, Administração e Contabilidade",
+        "type": "university",
+        "building": "university",
+        "building:levels": "2",
+        "operator": "Universidade Federal de Alagoas",
+        "short_name": "FEAC",
+        "website": "https://feac.ufal.br/",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7753495,
+          -9.5556352
+        ]
+      },
+      "properties": {
+        "osm_id": "way/368056733",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7752143,
+          -9.5554317
+        ]
+      },
+      "properties": {
+        "osm_id": "way/368056734",
+        "name": "",
+        "type": "university",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.77558,
+          -9.5554105
+        ]
+      },
+      "properties": {
+        "osm_id": "way/368056738",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7754865,
+          -9.5557073
+        ]
+      },
+      "properties": {
+        "osm_id": "way/368056739",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7720757,
+          -9.5535489
+        ]
+      },
+      "properties": {
+        "osm_id": "way/370627928",
+        "name": "",
+        "type": "university",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7779215,
+          -9.5563942
+        ]
+      },
+      "properties": {
+        "osm_id": "way/379470881",
+        "name": "",
+        "type": "parking",
+        "amenity": "parking",
+        "fee": "no",
+        "parking": "surface"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.777767,
+          -9.554616
+        ]
+      },
+      "properties": {
+        "osm_id": "way/404591641",
+        "name": "",
+        "type": "building",
+        "building": "yes",
+        "description": "Centro de Interesse Comunitário",
+        "ref": "CIC"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7700507,
+          -9.5528606
+        ]
+      },
+      "properties": {
+        "osm_id": "way/404591646",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7721672,
+          -9.5551156
+        ]
+      },
+      "properties": {
+        "osm_id": "way/404593996",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7751485,
+          -9.5563282
+        ]
+      },
+      "properties": {
+        "osm_id": "way/404594001",
+        "name": "",
+        "type": "university",
+        "building": "university",
+        "nohousenumber": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7744855,
+          -9.5528343
+        ]
+      },
+      "properties": {
+        "osm_id": "way/405147298",
+        "name": "",
+        "type": "parking",
+        "amenity": "parking"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7757377,
+          -9.5558281
+        ]
+      },
+      "properties": {
+        "osm_id": "way/405147299",
+        "name": "",
+        "type": "parking",
+        "amenity": "parking",
+        "parking": "surface"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7781661,
+          -9.5549512
+        ]
+      },
+      "properties": {
+        "osm_id": "way/405147301",
+        "name": "",
+        "type": "bench",
+        "amenity": "bench",
+        "material": "concrete"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7749042,
+          -9.5532232
+        ]
+      },
+      "properties": {
+        "osm_id": "way/405147303",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7706833,
+          -9.5528711
+        ]
+      },
+      "properties": {
+        "osm_id": "way/405147304",
+        "name": "",
+        "type": "residential",
+        "building": "residential",
+        "building:levels": "2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7709489,
+          -9.5526736
+        ]
+      },
+      "properties": {
+        "osm_id": "way/405147307",
+        "name": "",
+        "type": "residential",
+        "building": "residential",
+        "building:levels": "2"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7741012,
+          -9.553046
+        ]
+      },
+      "properties": {
+        "osm_id": "way/466361731",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7740759,
+          -9.5532563
+        ]
+      },
+      "properties": {
+        "osm_id": "way/466361732",
+        "name": "",
+        "type": "university",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7738603,
+          -9.5532235
+        ]
+      },
+      "properties": {
+        "osm_id": "way/466361733",
+        "name": "",
+        "type": "university",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7738991,
+          -9.5530099
+        ]
+      },
+      "properties": {
+        "osm_id": "way/466361734",
+        "name": "",
+        "type": "university",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7765507,
+          -9.5562572
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988319",
+        "name": "Biblioteconomia",
+        "type": "university",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7719428,
+          -9.5559215
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988321",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.771483,
+          -9.5558342
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988323",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7731043,
+          -9.5551973
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988324",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.772958,
+          -9.555411
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988325",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7726725,
+          -9.5562201
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988326",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7728003,
+          -9.5558659
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988327",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7740433,
+          -9.5562397
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988328",
+        "name": "Instituto de Psicologia - IP",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7771687,
+          -9.554321
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988330",
+        "name": "Bloco 06 - IGDEMA",
+        "type": "building",
+        "building": "yes",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7762896,
+          -9.5539641
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988331",
+        "name": "",
+        "type": "university",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7758242,
+          -9.5531615
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988332",
+        "name": "",
+        "type": "university",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7755962,
+          -9.5533441
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988333",
+        "name": "",
+        "type": "university",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7769541,
+          -9.5530048
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988334",
+        "name": "Centro de Pesquisa de Tecnologia Digitais para Educação (CPTEC)",
+        "type": "school",
+        "building": "school",
+        "building:levels": "1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7763036,
+          -9.5529487
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988335",
+        "name": "",
+        "type": "university",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7805703,
+          -9.5527331
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988358",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7808506,
+          -9.5528891
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988359",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7810639,
+          -9.5526735
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988360",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7819477,
+          -9.5526853
+        ]
+      },
+      "properties": {
+        "osm_id": "way/493988364",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7752833,
+          -9.5538028
+        ]
+      },
+      "properties": {
+        "osm_id": "way/544426692",
+        "name": "Praça de Alimentação UFAL",
+        "type": "food_court",
+        "amenity": "food_court",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7748284,
+          -9.5562026
+        ]
+      },
+      "properties": {
+        "osm_id": "way/640380344",
+        "name": "",
+        "type": "building",
+        "building": "yes"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.780242,
+          -9.5532784
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1127914194",
+        "name": "",
+        "type": "pitch",
+        "athletics": "high_jump",
+        "leisure": "pitch",
+        "sport": "athletics"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7797951,
+          -9.5541837
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1127914195",
+        "name": "",
+        "type": "track",
+        "area": "yes",
+        "athletics": "pole_vault",
+        "leisure": "track",
+        "sport": "athletics"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7795746,
+          -9.5540701
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1127914196",
+        "name": "",
+        "type": "pitch",
+        "athletics": "pole_vault",
+        "leisure": "pitch",
+        "sport": "athletics"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7800167,
+          -9.5542951
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1127914197",
+        "name": "",
+        "type": "pitch",
+        "athletics": "pole_vault",
+        "leisure": "pitch",
+        "sport": "athletics"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7797236,
+          -9.5543257
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1127914198",
+        "name": "",
+        "type": "track",
+        "area": "yes",
+        "athletics": "javelin_throw",
+        "leisure": "track",
+        "sport": "athletics"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7797195,
+          -9.5543149
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1127914199",
+        "name": "",
+        "type": "track",
+        "area": "yes",
+        "athletics": "steeplechase",
+        "leisure": "track",
+        "sport": "athletics"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7796039,
+          -9.553902
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1127914200",
+        "name": "",
+        "type": "pitch",
+        "athletics": "long_jump",
+        "leisure": "pitch",
+        "sport": "athletics",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7799074,
+          -9.5533184
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1127914201",
+        "name": "",
+        "type": "pitch",
+        "athletics": "long_jump",
+        "leisure": "pitch",
+        "sport": "athletics",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7797551,
+          -9.55361
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1127914202",
+        "name": "",
+        "type": "track",
+        "area": "yes",
+        "athletics": "long_jump",
+        "leisure": "track",
+        "sport": "athletics"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7797896,
+          -9.5536272
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1127914203",
+        "name": "",
+        "type": "track",
+        "area": "yes",
+        "athletics": "long_jump",
+        "leisure": "track",
+        "sport": "athletics"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7796383,
+          -9.5539193
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1127914204",
+        "name": "",
+        "type": "pitch",
+        "athletics": "long_jump",
+        "leisure": "pitch",
+        "sport": "athletics",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7799419,
+          -9.5533357
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1127914205",
+        "name": "",
+        "type": "pitch",
+        "athletics": "long_jump",
+        "leisure": "pitch",
+        "sport": "athletics",
+        "surface": "sand"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7741915,
+          -9.5550963
+        ]
+      },
+      "properties": {
+        "osm_id": "way/1341542148",
+        "name": "Instituto de Matemática",
+        "type": "university",
+        "building": "university"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.7799907,
+          -9.5537476
+        ]
+      },
+      "properties": {
+        "osm_id": "relation/15093653",
+        "name": "",
+        "type": "multipolygon",
+        "athletics": "running",
+        "leisure": "track",
+        "sport": "athletics"
+      }
+    }
+  ]
+}
